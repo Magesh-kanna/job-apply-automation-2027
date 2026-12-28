@@ -1,0 +1,21 @@
+{
+  "_comment": "LinkedIn DM Automation Configuration. Modify the fields below to customize your outreach.",
+  "custom_message": "Hi ${firstname}, hope you're having a productive week! Noticed your profile and wanted to reach out regarding your work at ${company}. Would love to connect and share notes whenever you have a moment.",
+  "count_of_members": 1,
+  "designation_of_members": [
+    "Flutter Developer",
+    "Mobile Developer",
+    "Mobile App Developer",
+    "Mobile Applications Developer",
+    "Software Engineer",
+    "Android Developer"
+  ],
+  "company_of_members": [],
+  "csv_file_path": "Connections.csv",
+  "dry_run": true,
+  "delay_between_messages_seconds": {
+    "min": 45,
+    "max": 90
+  },
+  "cdp_url": "http://localhost:9222"
+}
